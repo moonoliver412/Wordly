@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+}
+
+header p {
+  color: #94a3b8;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  padding: 12px 16px;
+  border: none;
+  background: #38bdf8;
+  color: black;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0ea5e9;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: left;
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.error {
+  color: #f87171;
+  margin-top: 10px;
+}
+
+.definition {
+  margin-bottom: 15px;
+}
+
+.synonyms span {
+  display: inline-block;
+  background: #334155;
+  padding: 5px 8px;
+  margin: 3px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.audio-btn {
+  margin-top: 10px;
+  background: #22c55e;
+}
+
+.save-btn {
+  margin-top: 10px;
+  background: #facc15;
+}
+
+.favorites {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.favorites ul {
+  list-style: none;
+  padding: 0;
+}
+
+.favorites li {
+  background: #1e293b;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
